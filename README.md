@@ -99,7 +99,7 @@ I work on web development and mobile app development, and I enjoy learning new t
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [File Organizer](https://github.com/SulamiDev/File-Organizer/releases/tag/v1.0.0) in [SulamiDev/File-Organizer](https://github.com/SulamiDev/File-Organizer)
+1. 🚀 Published release [SulamiDev-Notes](https://github.com/SulamiDev/SulamiDev-Notes/releases/tag/v1.0.0) in [SulamiDev/SulamiDev-Notes](https://github.com/SulamiDev/SulamiDev-Notes)
 <!--END_SECTION:activity-->
 
 ---
